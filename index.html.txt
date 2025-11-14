@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Electrical Power System Engineer | Portfolio</title>
+<style>
+body {
+margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+background: #f5f5f5;
+color: #333;
+}
+
+header {
+background: #003366;
+color: white;
+padding: 20px;
+text-align: center;
+}
+
+nav {
+background: #002244;
+padding: 10px;
+text-align: center;
+}
+
+nav a {
+color: white;
+margin: 0 15px;
+text-decoration: none;
+font-weight: bold;
+}
+
+section {
+padding: 40px;
+max-width: 900px;
+margin: auto;
+background: white;
+margin-top: 20px;
+border-radius: 8px;
+}
+
+h2 {
+color: #002244;
+}
+
+.skills li, .projects li {
+margin-bottom: 10px;
+}
+
+footer {
+text-align: center;
+padding: 15px;
+background: #003366;
+color: white;
+margin-top: 20px;
+}
+
+.contact-box {
+background: #eef3ff;
+padding: 15px;
+border-radius: 6px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Your Name</h1>
+<p>Electrical Power System Engineer</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#experience">Experience</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<h2>About Me</h2>
+<p>
+I am an Electrical Power System Engineer specializing in power generation, transmission,
+distribution, grid stability, load flow studies, and renewable integration.
+I am passionate about designing safe, efficient, and reliable electrical systems.
+</p>
+</section>
+
+<section id="skills">
+<h2>Technical Skills</h2>
+<ul class="skills">
+<li>Power System Analysis (Load Flow, Short Circuit, Stability)</li>
+<li>Distribution & Transmission System Design</li>
+<li>Protection & Coordination Studies</li>
+<li>SCADA & Substation Automation</li>
+<li>Renewable Energy Integration (Solar, Wind)</li>
+<li>ETAP, DIgSILENT PowerFactory, MATLAB/Simulink</li>
+<li>AutoCAD Electrical, PLC Basics</li>
+</ul>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<ul class="projects">
+<li><strong>Load Flow Analysis of a 132/33kV Substation</strong> – Optimized transformer loading and feeder balancing.</li>
+<li><strong>Microgrid Design with Solar PV</strong> – Developed a hybrid renewable energy model with storage.</li>
+<li><strong>Protection Coordination Study</strong> – Designed relay settings and fault current calculations.</li>
+</ul>
+</section>
+
+<section id="experience">
+<h2>Professional Experience</h2>
+<p><strong>Electrical Power System Engineer</strong><br>
+Company Name | Years
+- Performed power system studies and network modelling
+- Designed MV/LV distribution systems
+- Conducted substation design and commissioning support
+- Worked with SCADA, protection relays, and power quality analysis
+</p>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="contact-box">
+<p>Email: <strong>your-email@example.com</strong></p>
+<p>LinkedIn: <strong>linkedin.com/in/yourprofile</strong></p>
+<p>Phone: <strong>+123 456 7890</strong></p>
+</div>
+</section>
+
+<footer>
+© 2025 Your Name | Electrical Power System Engineer
+</footer>
+
+</body>
+</html>
